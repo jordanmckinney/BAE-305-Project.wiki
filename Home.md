@@ -35,7 +35,7 @@ Could another test engineer replicate your tests?
 ### Headlight
 We performed tests using the photoresistor to get the values of different shades of light. Using these results we were able to determine at what value we wanted the headlight to automatically turn on. A table of the different values we found is shown below.
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/c81cc8561be64738a24a25ffe40d2435.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/project.PNG)
 
 
 
