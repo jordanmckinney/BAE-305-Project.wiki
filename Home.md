@@ -1,0 +1,49 @@
+# 305 Project File
+
+# By: Jordan McKinney
+
+## Summary
+
+Is the summary of appropriate length? Does it describe the project and results?
+
+We had two individual ideas that were combined into one project. The project consisted of modifying a custom built electric bicycle by adding an automatic headlight and a battery monitoring system. We added a photo sensor onto the bicycle to detect when low-light conditions are present. The photo sensor sends data to the Arduino and if the reading is low enough the Aurduino automatically turns on the headlight. We also added a battery monitoring system to the bicycle so that we are able to determine the charge state of the battery. This required using the Arduino to read changes in battery voltage and compare those voltages to a table to determine the current percentage of remaining battery life. The Arduino then changes the color of the LED to correspond with a charge state of high, medium, or low. 
+
+
+# Design Description
+Could technician build your design based on this documentation?
+
+
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/17a62d3868a14f7f8e38ea9729668de1.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/65eb15256ad54945a0e3f46a2c02da9b.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/77a628ba4aa84eb4ab0830abfaf5094b.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7ea7d003b1ce42c89d7da119cf9d1a65.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7f5928b013664734815f9a0f1fa252c2.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/aae7f62a042341b786e32adfd01fef61.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/ada64d54fcac4f71a7ad7121271da6dd.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/c81cc8561be64738a24a25ffe40d2435.jpeg)
+
+# Testing Description
+Could another test engineer replicate your tests?
+### Headlight
+We performed tests using the photoresistor to get the values of different shades of light. Using these results we were able to determine at what value we wanted the headlight to automatically turn on. A table of the different values we found is shown below.
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/c81cc8561be64738a24a25ffe40d2435.jpeg)
+
+
+
+# Decision Discussion
+ Could competent engineer build on top of your design with modifications to provide different capabilities?
+
+# Test Results Discussion
+Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
+
+# Testing Results
+Were the test results described correctly? Were the proper tests performed to measure system capabilities?
