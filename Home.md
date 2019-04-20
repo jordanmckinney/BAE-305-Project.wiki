@@ -1,8 +1,6 @@
 # 305 Project File
 
-# By: Jordan McKinney
-
-## Summary
+# Summary
 
 Is the summary of appropriate length? Does it describe the project and results?
 
@@ -37,7 +35,9 @@ We performed tests using the photoresistor to get the values of different shades
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
 
-
+###
+Battery Monitor
+We first performed a test on what type of LED to use in our system. We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. 
 
 # Decision Discussion
  Could competent engineer build on top of your design with modifications to provide different capabilities?
