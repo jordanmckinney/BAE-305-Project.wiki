@@ -12,8 +12,14 @@ Could technician build your design based on this documentation?
 ### Materials
 The materials we used in this project were one breadboard, one Arduino, one relay, one 12V battery, one headlight, one color changing LED, one computer, 
 
-### Circuit Design
+## Circuit Design
+## Headlight
 The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1,where it is in line with the photoresistor. The photoresistor beings at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. 
+### Battery Monitor
+Other side of breadboard:
+Arduino to A1, A1 to middle of v divider
+red side to 10kohm to 5kohm to ground
+LED to 330 ohm 
 
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/17a62d3868a14f7f8e38ea9729668de1.jpeg)
@@ -40,6 +46,8 @@ We performed tests using the photoresistor to get the values of different shades
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
 
 ### Battery Monitor
+
+
 
 # Decision Discussion
  Could competent engineer build on top of your design with modifications to provide different capabilities?
