@@ -9,9 +9,13 @@ We had two individual ideas that were combined into one project. The project con
 
 # Design Description
 Could technician build your design based on this documentation?
+### Materials
+The materials we used in this project were one breadboard, one Arduino, one relay, one 12V battery, one headlight, one color changing LED, one computer, 
 
+### Circuit Design
+The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1,where it is in line with the photoresistor. The photoresistor beings at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. 
 
-
+ 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/17a62d3868a14f7f8e38ea9729668de1.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/65eb15256ad54945a0e3f46a2c02da9b.jpeg)
@@ -35,15 +39,16 @@ We performed tests using the photoresistor to get the values of different shades
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
 
-###
-Battery Monitor
-We first performed a test on what type of LED to use in our system. We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. 
+### Battery Monitor
 
 # Decision Discussion
  Could competent engineer build on top of your design with modifications to provide different capabilities?
 
+We first had to decide on what type of LED to use in our system. We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. 
+
 # Test Results Discussion
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
+
 
 # Testing Results
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
