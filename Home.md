@@ -4,18 +4,22 @@
 
 Is the summary of appropriate length? Does it describe the project and results?
 
-We had two individual ideas that were combined into one project. The project consisted of modifying a custom built electric bicycle by adding an automatic headlight and a battery monitoring system. We added a photo sensor onto the bicycle to detect when low-light conditions are present. The photo sensor sends data to the Arduino and if the reading is low enough the Aurduino automatically turns on the headlight. We also added a battery monitoring system to the bicycle so that we are able to determine the charge state of the battery. This required using the Arduino to read changes in battery voltage and compare those voltages to a table to determine the current percentage of remaining battery life. The Arduino then changes the color of the LED to correspond with a charge state of high, medium, or low. 
+We had two individual ideas that were combined into one project. The project consisted of modifying a custom built electric bicycle by adding an automatic headlight and a battery monitoring system. We added a photo sensor onto the bicycle to detect when low-light conditions are present. The photo sensor sends data to the Arduino and if the reading is low enough the Aurduino automatically turns on the headlight. We also added a battery monitoring system to the bicycle so that we are able to determine the charge state of the battery. This required using the Arduino to read changes in battery voltage and compare those voltages to a table to determine the current percentage of remaining battery life. The Arduino then prints the value while also changing the color of the LED to correspond with a charge state of high, medium, or low. 
 
 
 # Design Description
 Could technician build your design based on this documentation?
+The following is the code we used to program our Arduino.
+
 ### Materials
-The materials we used in this project were one breadboard, one Arduino, one relay, one 12V battery, one headlight, one color changing LED, one computer, 
+The materials we used in this project were one breadboard, one Arduino, one relay, one 12V battery, one headlight, one color changing LED, one computer, two 10 kohm resistors, one 5 kohm resitor, one 330 ohm resistor, and a mess of wires
 
 ## Circuit Design
 ## Headlight
-The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1,where it is in line with the photoresistor. The photoresistor beings at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. 
+The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1, where it is in line with the photoresistor. The photoresistor begins at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. 
 ### Battery Monitor
+On the other side of the breadboard we have our battery monitoring circuit laid out. A voltage divider is set up with one 10 kohm resistor (voltage side) and one 5 kohm resistor (ground side). Connected to the output of the voltage divider is A1 on the breadboard, which is also connected to the Arduino.  
+
 Other side of breadboard:
 Arduino to A1, A1 to middle of v divider
 red side to 10kohm to 5kohm to ground
@@ -46,7 +50,7 @@ We performed tests using the photoresistor to get the values of different shades
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
 
 ### Battery Monitor
-
+The biggest testing we performed related to the battery's state of charge description. We modeled our testing after other battery state of charge graphs and tables, 
 
 
 # Decision Discussion
