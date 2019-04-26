@@ -18,7 +18,7 @@ The materials we used in this project were one breadboard, one Arduino, one rela
 ## Headlight
 The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1, where it is in line with the photoresistor. The photoresistor begins at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. 
 ### Battery Monitor
-On the other side of the breadboard we have our battery monitoring circuit laid out. A voltage divider is set up with one 10 kohm resistor (voltage side) and one 5 kohm resistor (ground side). Connected to the output of the voltage divider is A1 on the breadboard, which is also connected to the Arduino.  
+On the other side of the breadboard we have our battery monitoring circuit laid out. A voltage divider is set up with one 10 kohm resistor (voltage side) and one 5 kohm resistor (ground side). Connected to the output of the voltage divider is A1 on the breadboard, which is also connected to the Arduino.   
 
 Other side of breadboard:
 Arduino to A1, A1 to middle of v divider
@@ -28,13 +28,11 @@ LED to 330 ohm
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/17a62d3868a14f7f8e38ea9729668de1.jpeg)
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/65eb15256ad54945a0e3f46a2c02da9b.jpeg)
+
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/77a628ba4aa84eb4ab0830abfaf5094b.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7ea7d003b1ce42c89d7da119cf9d1a65.jpeg)
-
-
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/ada64d54fcac4f71a7ad7121271da6dd.jpeg)
 
