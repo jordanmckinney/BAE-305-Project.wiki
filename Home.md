@@ -19,7 +19,16 @@ The materials we used in this project were one breadboard, one Arduino, one rela
 # Circuit Design
 
 ## Headlight
-The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1, where it is in line with the photoresistor. The photoresistor begins at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. The relay is also connected ot ground from the top right pin. The center pin goes to the Arduino, and the pin on the left of the relay goes to the red wire of the headlight. 
+The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1, where it is in line with the photoresistor. The photoresistor begins at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. The relay is also connected to ground from the GND pins. The VOC pin goes to the red (+) bus, and the K1 and K2 pins connect to the red and black wires of the headlight respectively. 
+
+## Battery Monitor
+On the other side of the breadboard we have our battery monitoring circuit laid out. A voltage divider is set up with one 10 kohm resistor (voltage side) and one 5 kohm resistor (ground side). Connected to the output of the voltage divider is A1 on the Arduino. The battery positive and ground wires are connected to the breadboard red (+) and blue (-) buses respectively. The LED is wired as follows: first leg to DC pin 2 on Arduino, second leg to 330 ohm resistor which goes to ground, third leg to DC pin 3 on Arduino, fourth leg to DC pin 4 on Arduino. 
+
+The pictures below show the circuit described above.
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/CD91AB69-2B1A-459B-9A35-E0124F76EE33.jpeg)
+ 
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/19BC081E-D4CF-4128-9E5E-97BB65E7C73C.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/FA0E858F-530D-4543-9750-DF16D342B45B.jpeg)
 
@@ -27,19 +36,6 @@ The Arduino is connected to the computer through the USB port. From the 5V pin o
 
 
 
-Add in relay
-
-## Battery Monitor
-On the other side of the breadboard we have our battery monitoring circuit laid out. A voltage divider is set up with one 10 kohm resistor (voltage side) and one 5 kohm resistor (ground side). Connected to the output of the voltage divider is A1 on the breadboard, which is also connected to the Arduino at pin .  
-
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/CD91AB69-2B1A-459B-9A35-E0124F76EE33.jpeg)
- 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/19BC081E-D4CF-4128-9E5E-97BB65E7C73C.jpeg)
-
-Other side of breadboard:
-Arduino to A1, A1 to middle of v divider
-red side to 10kohm to 5kohm to ground
-LED to 330 ohm 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDGreen.jpeg)
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDRed.jpeg)
@@ -69,6 +65,14 @@ We tried to use three different colored LEDs and quickly discovered that they we
 # Test Results Discussion
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
 
+The system we built is able to detect low-light conditions and power on a headlight.  It is also able to read the state of charge of a battery, print the value on a screen, and light an LED with a color corresponding to the percentage of charge left. This system was designed to fit onto an electric bicycle, to be used for personal use. Below are pictures of the LED, the red light is showing "low" battery percentage, the blue light is showing "medium" battery percentage, the green light is showing "high" battery percentage. The red or low corresponds to a percentage of 000, the blue or medium corresponds to a percentage of 000, and the green corresponds to a percentage of 000.
+The design works well doing what it was designed to do, that being said it would not work well under different conditions. For example, a larger battery, a different headlight, or extremely rough conditions. 
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDRed.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDGreen.jpeg)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
 
 # Testing Results
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
