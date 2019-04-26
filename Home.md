@@ -10,6 +10,7 @@ We had two individual ideas that were combined into one project. The project con
 # Design Description
 Could technician build your design based on this documentation?
 The following is the code we used to program our Arduino.
+https://github.com/AudleySmith2/Code.wiki.git 
 
 ### Materials
 The materials we used in this project were one breadboard, one Arduino, one relay, one 12V battery, one headlight, one color changing LED, one computer, two 10 kohm resistors, one 5 kohm resitor, one 330 ohm resistor, and a mess of wires
@@ -24,8 +25,10 @@ Other side of breadboard:
 Arduino to A1, A1 to middle of v divider
 red side to 10kohm to 5kohm to ground
 LED to 330 ohm 
-
- 
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDGreen.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDRed.jpeg)
+ ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/SOCGraph.jpeg)
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/17a62d3868a14f7f8e38ea9729668de1.jpeg)
 
 
@@ -46,13 +49,17 @@ We performed tests using the photoresistor to get the values of different shades
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
 
 ### Battery Monitor
-The biggest testing we performed related to the battery's state of charge description. We modeled our testing after other battery state of charge graphs and tables, 
+The most time consuming testing we performed was related to the battery's state of charge description. We modeled our testing after other battery state of charge graphs and tables similar to the one below. 
+ 
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/SOCGraph.jpeg)
+
+We took readings at different levels of 
 
 
 # Decision Discussion
  Could competent engineer build on top of your design with modifications to provide different capabilities?
 
-We first had to decide on what type of LED to use in our system. We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. 
+We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. The next decision we had to make was whether or not to use a relay, which we decided to use. It was a struggle figuring out how to use the relay, but once we did it worked perfectly. One improvement that could have been made was the use of the voltage divider. On the surface it did the job, but how it allowed the voltage to flow was not ideal. We ended up having a few grounding issues with the voltage divider and in the end did not get it to work exactly how we wanted. The major issue we had was the type of wires that came with our Arduino were not the best suited to fit our circuits' needs. 
 
 # Test Results Discussion
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
