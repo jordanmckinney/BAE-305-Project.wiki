@@ -21,7 +21,7 @@ The materials we used in this project were one breadboard, one Arduino, one rela
 ## Headlight
 The Arduino is connected to the computer through the USB port. From the 5V pin on the Arduino a wire is connected to the red (+) bus on the bread board, and from the GND pin a wire is connected to the blue (-) bus on the breadboard. The red bus on the breadboard is connected to A1, where it is in line with the photoresistor. The photoresistor begins at B1 and ends at B4. The Arduino is connected to the photoresistor from pin A0 to the breadboard at A4. Also connected to the 4 bus on the breadboard is a 10 kohm resistor at the C4 pin. The resistor stretches to the C9 pin, and is connected to the ground bus through a wire at D9. The relay is also connected ot ground from the top right pin. The center pin goes to the Arduino, and the pin on the left of the relay goes to the red wire of the headlight. 
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/77a628ba4aa84eb4ab0830abfaf5094b.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/FA0E858F-530D-4543-9750-DF16D342B45B.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7ea7d003b1ce42c89d7da119cf9d1a65.jpeg)
 
