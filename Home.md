@@ -34,22 +34,14 @@ The pictures below show the circuit described above.
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/43D68DCF-8AFA-44B6-BBF1-CBE2053CC856.jpeg)
 
-
-
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDGreen.jpeg)
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDRed.jpeg)
-
-
-
 # Testing Description
 Could another test engineer replicate your tests?
-### Headlight
+## Headlight
 We performed tests using the photoresistor to get the values of different shades of light. Using these results we were able to determine at what value we wanted the headlight to automatically turn on. A table of the different values we found is shown below.
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
 
-### Battery Monitor
+## Battery Monitor
 The most time consuming testing we performed was related to the battery's state of charge description. We modeled our testing after other battery state of charge graphs and tables similar to the one below. 
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/SOCGraph.jpeg)
