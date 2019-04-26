@@ -35,7 +35,7 @@ The pictures below show the circuit described above.
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/43D68DCF-8AFA-44B6-BBF1-CBE2053CC856.jpeg)
 
 # Testing Description
-Could another test engineer replicate your tests?
+
 ## Headlight
 We performed tests using the photoresistor to get the values of different shades of light. Using these results we were able to determine at what value we wanted the headlight to automatically turn on. A table of the different values we found is shown below.
 
@@ -50,7 +50,6 @@ We took readings at different levels of
 
 
 # Decision Discussion
- Could competent engineer build on top of your design with modifications to provide different capabilities?
 
 We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. The next decision we had to make was whether or not to use a relay, which we decided to use. It was a struggle figuring out how to use the relay, but once we did it worked perfectly. One improvement that could have been made was the use of the voltage divider. On the surface it did the job, but how it allowed the voltage to flow was not ideal. We ended up having a few grounding issues with the voltage divider and in the end did not get it to work exactly how we wanted. The major issue we had was the type of wires that came with our Arduino were not the best suited to fit our circuits' needs. 
 
