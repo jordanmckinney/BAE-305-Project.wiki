@@ -32,7 +32,7 @@ Add in relay
 ## Battery Monitor
 On the other side of the breadboard we have our battery monitoring circuit laid out. A voltage divider is set up with one 10 kohm resistor (voltage side) and one 5 kohm resistor (ground side). Connected to the output of the voltage divider is A1 on the breadboard, which is also connected to the Arduino at pin .  
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/17a62d3868a14f7f8e38ea9729668de1.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/CD91AB69-2B1A-459B-9A35-E0124F76EE33.jpeg)
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/ada64d54fcac4f71a7ad7121271da6dd.jpeg)
 
