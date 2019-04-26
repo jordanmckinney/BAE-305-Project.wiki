@@ -34,9 +34,7 @@ LED to 330 ohm
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7ea7d003b1ce42c89d7da119cf9d1a65.jpeg)
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7f5928b013664734815f9a0f1fa252c2.jpeg)
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/aae7f62a042341b786e32adfd01fef61.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/ada64d54fcac4f71a7ad7121271da6dd.jpeg)
 
