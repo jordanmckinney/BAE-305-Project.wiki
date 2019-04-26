@@ -23,7 +23,7 @@ The Arduino is connected to the computer through the USB port. From the 5V pin o
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/FA0E858F-530D-4543-9750-DF16D342B45B.jpeg)
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/7ea7d003b1ce42c89d7da119cf9d1a65.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/4064BC41-DC64-4B9D-9D52-D953AD5ADE04.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/c81cc8561be64738a24a25ffe40d2435.jpeg)
 
