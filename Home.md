@@ -34,7 +34,7 @@ On the other side of the breadboard we have our battery monitoring circuit laid 
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/CD91AB69-2B1A-459B-9A35-E0124F76EE33.jpeg)
  
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/FA0E858F-530D-4543-9750-DF16D342B45B.jpeg)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/19BC081E-D4CF-4128-9E5E-97BB65E7C73C.jpeg)
 
 Other side of breadboard:
 Arduino to A1, A1 to middle of v divider
