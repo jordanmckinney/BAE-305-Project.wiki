@@ -46,7 +46,7 @@ The most time consuming testing we performed was related to the battery's state 
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/SOCGraph.jpeg)
 
-We took readings at different levels of 
+We took readings at different levels of chargedness 
 
 
 # Decision Discussion
@@ -64,6 +64,11 @@ The design works well doing what it was designed to do, that being said it would
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDGreen.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
+
+The following graph and table are the result of the state of charge testing we completed. 
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart.png)
+
 
 # Testing Results
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
