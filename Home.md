@@ -48,7 +48,7 @@ The most time consuming testing we performed was related to the battery's state 
 
 We took readings at different levels of chargedness, recorded their values, and found what would be considered to be high, low, and medium for the battery we used. We measured both the voltage outputs at the voltage divider and the battery itself. We did this in order to calibrate the Arduino to output the correct percentage, since it reads from the voltage divider. The following table has the voltage divider values on the left and the actual battery values on the right. The graph shows the  
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/.png)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart.png)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.png)
 
