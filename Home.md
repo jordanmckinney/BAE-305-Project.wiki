@@ -46,9 +46,9 @@ The most time consuming testing we performed was related to the battery's state 
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/SOCGraph.jpeg)
 
-We took readings at different levels of chargedness, recorded their values, and found what would be considered to be high, low, and medium for the battery we used. We measured both the voltage outputs at the voltage divider and the battery itself. We did this in order to calibrate the Arduino to output the correct percentage, since it reads from the voltage divider. The following table has the voltage divider values on the left and the actual battery values on the right. The graph shows the  
+We took readings at different levels of chargedness, recorded their values, and found what would be considered to be high, low, and medium for the battery we used. We measured both the voltage outputs at the voltage divider and the battery itself. We did this in order to calibrate the Arduino to output the correct percentage, since it reads from the voltage divider. The following table has the voltage divider values on the left and the actual battery values on the right. The graph shows the percentage of the battery life as it corresponds to an actual numerical value of the battery's voltage.
 
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart.png)
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart1.png)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.png)
 
@@ -57,9 +57,8 @@ We took readings at different levels of chargedness, recorded their values, and 
 We tried to use three different colored LEDs and quickly discovered that they were not made for 12V, as they blew up. We settled on a color changing LED paired with a 330 ohm resistor. The next decision we had to make was whether or not to use a relay, which we decided to use. It was a struggle figuring out how to use the relay, but once we did it worked perfectly. One improvement that could have been made was the use of the voltage divider. On the surface it did the job, but how it allowed the voltage to flow was not ideal. We ended up having a few grounding issues with the voltage divider and in the end did not get it to work exactly how we wanted. The major issue we had was the type of wires that came with our Arduino were not the best suited to fit our circuits' needs. 
 
 # Test Results Discussion
-Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
 
-The system we built is able to detect low-light conditions and power on a headlight.  It is also able to read the state of charge of a battery, print the value on a screen, and light an LED with a color corresponding to the percentage of charge left. This system was designed to fit onto an electric bicycle, to be used for personal use. Below are pictures of the LED, the red light is showing "low" battery percentage, the blue light is showing "medium" battery percentage, the green light is showing "high" battery percentage. The red or low corresponds to a percentage of 30-0, the blue or medium corresponds to a percentage of 60-30, and the green corresponds to a percentage of 100-60.
+The system we built is able to detect low-light conditions and power on a headlight. It is also able to read the state of charge of a battery, print the value on a screen, and light an LED with a color corresponding to the percentage of charge left. This system was designed to fit onto an electric bicycle, to be used for personal use. Below are pictures of the LED, the red light is showing "low" battery percentage, the blue light is showing "medium" battery percentage, the green light is showing "high" battery percentage. The red or low corresponds to a percentage of 30-0, the blue or medium corresponds to a percentage of 60-30, and the green corresponds to a percentage of 100-60.
 The design works well doing what it was designed to do, that being said it would not work well under different conditions. For example, a larger battery, a different headlight, or extremely rough conditions. 
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDRed.jpeg)
@@ -68,5 +67,15 @@ The design works well doing what it was designed to do, that being said it would
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
 
-# Testing Results
-Were the test results described correctly? Were the proper tests performed to measure system capabilities?
+# Test Results 
+
+The test results of the tests we performed are shown in the tables and graphs below. 
+
+State of Charge determination testing:
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart1.png)
+
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.png)
+
+Photoresistor value needed to turn on the headlight test:
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
