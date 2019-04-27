@@ -46,8 +46,11 @@ The most time consuming testing we performed was related to the battery's state 
  
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/SOCGraph.jpeg)
 
-We took readings at different levels of chargedness 
+We took readings at different levels of chargedness, recorded their values, and found what would be considered to be high, low, and medium for the battery we used. We measured both the voltage outputs at the voltage divider and the battery itself. We did this in order to calibrate the Arduino to output the correct percentage, since it reads from the voltage divider. The following table has the voltage divider values on the left and the actual battery values on the right. The graph shows the  
 
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart.png)
+
+![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.png)
 
 # Decision Discussion
 
@@ -56,7 +59,7 @@ We tried to use three different colored LEDs and quickly discovered that they we
 # Test Results Discussion
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
 
-The system we built is able to detect low-light conditions and power on a headlight.  It is also able to read the state of charge of a battery, print the value on a screen, and light an LED with a color corresponding to the percentage of charge left. This system was designed to fit onto an electric bicycle, to be used for personal use. Below are pictures of the LED, the red light is showing "low" battery percentage, the blue light is showing "medium" battery percentage, the green light is showing "high" battery percentage. The red or low corresponds to a percentage of 000, the blue or medium corresponds to a percentage of 000, and the green corresponds to a percentage of 000.
+The system we built is able to detect low-light conditions and power on a headlight.  It is also able to read the state of charge of a battery, print the value on a screen, and light an LED with a color corresponding to the percentage of charge left. This system was designed to fit onto an electric bicycle, to be used for personal use. Below are pictures of the LED, the red light is showing "low" battery percentage, the blue light is showing "medium" battery percentage, the green light is showing "high" battery percentage. The red or low corresponds to a percentage of 30-0, the blue or medium corresponds to a percentage of 60-30, and the green corresponds to a percentage of 100-60.
 The design works well doing what it was designed to do, that being said it would not work well under different conditions. For example, a larger battery, a different headlight, or extremely rough conditions. 
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDRed.jpeg)
@@ -64,11 +67,6 @@ The design works well doing what it was designed to do, that being said it would
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDGreen.jpeg)
 
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/LEDBlue.jpeg)
-
-The following graph and table are the result of the state of charge testing we completed. 
-
-![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/chart.png)
-
 
 # Testing Results
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
