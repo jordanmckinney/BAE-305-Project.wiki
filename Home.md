@@ -1,5 +1,5 @@
 # 305 Project File
- Lukas Banhidy, Jordan McKinney, Audley Smith, Stephen Woolums
+ Lukas Banhidy, Jordan McKinney, Audley Smith, & Stephen Woolums
 
 # Summary
 
@@ -79,4 +79,5 @@ State of Charge determination testing:
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.png)
 
 Photoresistor value needed to turn on the headlight test:
+
 ![](https://github.com/jordanmckinney/BAE-305-Project/blob/master/table.PNG)
